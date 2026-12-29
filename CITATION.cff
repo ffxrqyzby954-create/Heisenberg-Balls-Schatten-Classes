@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Please cite the preprint using the following metadata."
+title: "Heisenberg balls in the Schatten classes"
+authors:
+  - family-names: Liu
+    given-names: Zhouding
+date-released: 2026-12-29
+repository-code: "https://github.com/ffxrqyzby954-create/Heisenberg-Balls-Schatten-Classes"
+keywords:
+  - discrete Heisenberg group
+  - Schatten classes
+  - trace class
+  - nuclear norm
+  - noncommutative L1
+  - metric distortion
+  - bi-Lipschitz embeddings
+  - dimension reduction
+  - doubling metric spaces
+  - vertical inequalities
+  - Naor–Young problem
+preferred-citation:
+  type: unpublished
+  title: "Heisenberg balls in the Schatten classes"
+  authors:
+    - family-names: Liu
+      given-names: Zhouding
+  year: 2026
+  notes: "Research preprint"
+  url: "https://github.com/ffxrqyzby954-create/Heisenberg-Balls-Schatten-Classes/blob/main/Trace_Class.pdf"
